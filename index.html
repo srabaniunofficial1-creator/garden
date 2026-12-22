@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>a little world for you</title>
+<meta name="claude:search" content="A personal tulip garden gift. Open the letter-like entrance, explore a swaying 3D tulip field with your pointer, and watch afternoon turn to night as fireflies write a message.">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="g"></canvas><div id="dof"></div>
+<div id="line">somewhere in this little universe, there’s a garden that blooms just for you.</div>
+<button id="snd" hidden>sound on</button>
+<div id="entry">
+<svg width="0" height="0"><symbol id="tu" viewBox="0 0 100 200"><path d="M50 198C52 150 44 110 50 70"/><path d="M50 70C24 66 24 34 31 16C40 24 45 30 50 44C55 30 60 24 69 16C77 36 75 66 50 70"/><path d="M38 24C44 8 49 6 50 6C54 10 60 16 62 24"/><path d="M50 185C20 165 10 125 16 92C30 118 46 140 50 170"/><path d="M50 170C66 150 82 135 88 112C90 145 72 172 50 185"/></symbol></svg>
+<svg class="t" style="left:2%;bottom:-10px;transform:rotate(8deg)"viewBox="0 0 100 200"><use href="#tu"/></svg>
+<svg class="t" style="left:13%;bottom:-70px;transform:rotate(-12deg)"viewBox="0 0 100 200"><use href="#tu"/></svg>
+<svg class="t" style="right:3%;bottom:-20px;transform:rotate(-9deg) scaleX(-1)"viewBox="0 0 100 200"><use href="#tu"/></svg>
+<svg class="t" style="right:4%;top:-40px;transform:rotate(197deg)"viewBox="0 0 100 200"><use href="#tu"/></svg>
+<svg class="t" style="left:5%;top:-60px;transform:rotate(155deg)"viewBox="0 0 100 200"><use href="#tu"/></svg>
+<h1>hi mohit ♡</h1>
+<p>i made a little world for you...</p>
+<button id="enter" disabled>planting your tulips…</button>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

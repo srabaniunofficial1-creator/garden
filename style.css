@@ -1,0 +1,16 @@
+:root{box-sizing:border-box;--paper:#f6efe0;--ink:#4a3b33}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--paper)}
+canvas#g{display:block;position:fixed;inset:0;touch-action:none}
+#dof{position:fixed;left:0;right:0;bottom:0;height:16%;pointer-events:none;backdrop-filter:blur(2.5px);-webkit-backdrop-filter:blur(2.5px);-webkit-mask-image:linear-gradient(transparent,#000);mask-image:linear-gradient(transparent,#000)}
+#entry{position:fixed;inset:0;z-index:5;background:radial-gradient(#fbf6ea,var(--paper) 75%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;color:var(--ink);transition:opacity 2.6s,transform 2.6s,visibility 2.6s}
+#entry.gone{opacity:0;transform:scale(1.08);visibility:hidden}
+h1{font:500 clamp(56px,12vw,104px)/1 Caveat,cursive;margin:0}
+p{font:italic clamp(19px,4vw,24px) 'Cormorant Garamond',Georgia,serif;margin:14px 0 36px}
+#enter{font:500 27px Caveat,cursive;color:var(--ink);background:none;border:1px solid #b98a7d;border-radius:40px;padding:8px 34px;cursor:pointer;animation:breathe 3.6s ease-in-out infinite}
+#enter:disabled{opacity:.5;animation:none}
+@keyframes breathe{50%{box-shadow:0 0 26px #e8a79a99;transform:scale(1.03)}}
+.t{position:absolute;width:clamp(80px,17vw,190px);fill:none;stroke:#8d6a5e;stroke-width:1.1;stroke-linecap:round}
+.t path{stroke-dasharray:420;animation:draw 3.5s ease both}
+@keyframes draw{from{stroke-dashoffset:420}}
+#line{position:fixed;left:6%;right:6%;text-align:center;color:#f7e5bd;font:500 clamp(17px,2.4vw,24px) Caveat,cursive;opacity:0;transition:opacity 4s;pointer-events:none;text-shadow:0 0 12px #000}
+#snd{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));font:20px Caveat,cursive;background:#0003;color:#fff;border:1px solid #fff6;border-radius:30px;padding:3px 14px;cursor:pointer}
